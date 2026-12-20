@@ -7,7 +7,7 @@
 - [**orbyn**](https://orbyn.dev): a working environment for multi-agent engineering — run and coordinate coding agents on your own accounts. in development, nothing released yet.
 - [**kinqs**](https://kinqsradio.com): an independent music brand spanning kinqs records and kinqs radio. partnered with district (vancouver) since 2021, and with major labels sony music entertainment, universal music group and warner music group.
 
-## early collaborator
+## collaborator
 
 - [**microsoft/autogen**](https://github.com/microsoft/autogen): microsoft's open-source framework for building multi-agent ai applications.
 
