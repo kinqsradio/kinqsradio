@@ -4,7 +4,7 @@
 
 ## founder
 
-- [**orbyn**](https://orbyn.dev): a local-first working environment for multi-agent engineering — run and coordinate coding agents like claude code, codex, cursor and opencode on your own accounts, with isolated worktrees, deterministic crew workflows, review gates, skills and persistent memory built in. in development, nothing released yet.
+- [**orbyn**](https://orbyn.dev): a local-first working environment for multi-agent engineering — run and coordinate coding agents on your own accounts. in development, nothing released yet.
 - [**kinqs**](https://kinqsradio.com): an independent music brand spanning kinqs records and kinqs radio. partnered with district (vancouver) since 2021, and with major labels sony music entertainment, universal music group and warner music group.
 
 ## open source
